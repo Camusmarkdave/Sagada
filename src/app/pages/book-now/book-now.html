@@ -1,0 +1,69 @@
+<section class="relative min-h-screen flex flex-col items-center pt-24 pb-12 px-6">
+  <div class="absolute inset-0 z-0 bg-black">
+    <div class="absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-black/90 z-10"></div>
+    <img src="/Images/SagadaView.png" alt="Book Now Background" class="w-full h-full object-cover opacity-50" />
+  </div>
+
+  <div class="relative z-10 w-full max-w-3xl mx-auto flex flex-col items-center">
+    
+    <h1 class="font-bebas text-6xl md:text-8xl text-white drop-shadow-xl mb-4 text-center mt-10 tracking-wider">
+      BOOK YOUR <span class="text-brand-gold">TOUR</span>
+    </h1>
+
+    <div class="w-full bg-white/5 p-8 md:p-10 rounded-3xl backdrop-blur-xl border border-white/10 shadow-2xl">
+      <p class="font-roboto text-gray-300 mb-8 text-center text-lg">
+        Ready to experience Sagada? Fill out the form below and we'll secure your spot for the adventure of a lifetime.
+      </p>
+
+      <form class="flex flex-col gap-6 font-roboto text-white">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="flex flex-col gap-2">
+            <label for="name" class="font-bold text-gray-400 tracking-wider text-xs uppercase ml-1">Full Name</label>
+            <input formControlName="name" type="text" id="name" class="p-4 rounded-lg bg-black/30 border border-white/10 focus:border-brand-gold focus:bg-black/50 outline-none transition-all placeholder-gray-600 text-white" placeholder="Juan Dela Cruz">
+          </div>
+          <div class="flex flex-col gap-2">
+            <label for="email" class="font-bold text-gray-400 tracking-wider text-xs uppercase ml-1">Email Address</label>
+            <input formControlName="email" type="email" id="email" class="p-4 rounded-lg bg-black/30 border border-white/10 focus:border-brand-gold focus:bg-black/50 outline-none transition-all placeholder-gray-600 text-white" placeholder="juan@example.com">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="flex flex-col gap-2">
+            <label for="phone" class="font-bold text-gray-400 tracking-wider text-xs uppercase ml-1">Phone Number</label>
+            <input type="tel" id="phone" class="p-4 rounded-lg bg-black/30 border border-white/10 focus:border-brand-gold focus:bg-black/50 outline-none transition-all placeholder-gray-600 text-white" placeholder="0919 235 9881">
+          </div>
+          <div class="flex flex-col gap-2">
+            <label for="tour" class="font-bold text-gray-400 tracking-wider text-xs uppercase ml-1">Select Tour Package</label>
+            <select formControlName="tourType" id="tour" class="p-4 rounded-lg bg-black/30 border border-white/10 focus:border-brand-gold outline-none transition-all text-white cursor-pointer appearance-none">
+              <option value="full">Full Sagada Experience (All Sites)</option>
+              <option value="sea">Sea of Clouds Early Morning</option>
+              <option value="cave">Sumaguing Cave Spelunking</option>
+              <option value="hanging-coffins">Hanging Coffins Tour</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="flex flex-col gap-2">
+            <label for="date" class="font-bold text-gray-400 tracking-wider text-xs uppercase ml-1">Tour Date</label>
+            <input formControlName="date" type="date" id="date" class="p-4 rounded-lg bg-black/30 border border-white/10 focus:border-brand-gold focus:bg-black/50 outline-none transition-all [color-scheme:dark] cursor-pointer text-white">
+          </div>
+          <div class="flex flex-col gap-2">
+            <label for="guests" class="font-bold text-gray-400 tracking-wider text-xs uppercase ml-1">Number of Guests</label>
+            <input formControlName="guests" type="number" id="guests" min="1" max="20" class="p-4 rounded-lg bg-black/30 border border-white/10 focus:border-brand-gold focus:bg-black/50 outline-none transition-all text-white" value="1">
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <label for="requests" class="font-bold text-gray-400 tracking-wider text-xs uppercase ml-1">Special Requests (Optional)</label>
+          <textarea id="requests" rows="3" class="p-4 rounded-lg bg-black/30 border border-white/10 focus:border-brand-gold focus:bg-black/50 outline-none transition-all placeholder-gray-600 resize-none text-white" placeholder="Let us know if you have any medical conditions or specific requirements..."></textarea>
+        </div>
+
+        <button (click)="onSubmit()" type="button" class="mt-4 bg-brand-gold text-black px-10 py-4 font-bebas text-3xl rounded-full shadow-lg hover:scale-[1.02] hover:bg-white transition-all duration-300 w-full cursor-pointer tracking-widest">
+          CONFIRM BOOKING
+        </button>
+      </form>
+    </div>
+  </div>
+</section>

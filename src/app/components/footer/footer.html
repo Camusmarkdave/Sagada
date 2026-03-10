@@ -1,0 +1,71 @@
+<footer class="bg-[#1a1a1a] text-gray-300 pt-16 pb-8 font-sans border-t border-white/10">
+  <div class="container mx-auto px-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+      <!-- Brand Section -->
+      <div class="space-y-4">
+        <h2 class="text-3xl font-bold text-white tracking-wider font-serif">SAGADA</h2>
+        <p class="text-sm leading-relaxed text-gray-400">
+          Experience the mystical mountains, ancient traditions, and breathtaking landscapes of the Philippines' northern highlands.
+        </p>
+        <div class="flex gap-4 pt-4">
+          <a href="#" class="hover:scale-110 transition-transform duration-300"><img src="/Images/twitter.png" alt="Twitter" class="w-5 h-5 opacity-70 hover:opacity-100"></a>
+          <a href="#" class="hover:scale-110 transition-transform duration-300"><img src="/Images/instagram.png" alt="Instagram" class="w-5 h-5 opacity-70 hover:opacity-100"></a>
+          <a href="#" class="hover:scale-110 transition-transform duration-300"><img src="/Images/youtube.png" alt="YouTube" class="w-5 h-5 opacity-70 hover:opacity-100"></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-white font-bold mb-6 tracking-wider text-sm">EXPLORE</h3>
+        <ul class="space-y-3 text-sm">
+          <li><a routerLink="/" class="hover:text-yellow-500 transition-colors duration-300 flex items-center gap-2"><span class="text-yellow-500/50">›</span> Home</a></li>
+          <li><a routerLink="/hanging-coffins" class="hover:text-yellow-500 transition-colors duration-300 flex items-center gap-2"><span class="text-yellow-500/50">›</span> Hanging Coffins</a></li>
+          <li><a routerLink="/sumaguing-cave" class="hover:text-yellow-500 transition-colors duration-300 flex items-center gap-2"><span class="text-yellow-500/50">›</span> Sumaguing Cave</a></li>
+          <li><a routerLink="/sea-of-clouds" class="hover:text-yellow-500 transition-colors duration-300 flex items-center gap-2"><span class="text-yellow-500/50">›</span> Sea of Clouds</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="text-white font-bold mb-6 tracking-wider text-sm">CONTACT</h3>
+        <ul class="space-y-4 text-sm">
+          <li class="flex items-start gap-3">
+            <span class="text-yellow-500 mt-0.5">📍</span>
+            <span class="leading-tight">Mountain Province,<br>Philippines</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <span class="text-yellow-500">📞</span>
+            <span>+63 912 345 6789</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <span class="text-yellow-500">✉️</span>
+            <span>explore@sagada.ph</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div>
+        <h3 class="text-white font-bold mb-6 tracking-wider text-sm">NEWSLETTER</h3>
+        <p class="text-sm text-gray-400 mb-4">Get the latest travel updates.</p>
+        <div class="flex flex-col gap-3">
+          <input #emailInput type="email" placeholder="Your email" 
+                 class="w-full bg-white/5 border border-white/10 rounded px-4 py-2.5 text-sm focus:outline-none focus:border-yellow-500 transition-colors text-white placeholder-gray-500">
+          <button (click)="subscribe(emailInput.value); emailInput.value = ''" 
+                  class="w-full bg-yellow-600 hover:bg-yellow-500 text-white font-bold py-2.5 px-4 rounded transition-all duration-300 text-sm tracking-wide shadow-lg hover:shadow-yellow-500/20">
+            SUBSCRIBE
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+      <p>&copy; {{ currentYear }} Sagada Adventures. All rights reserved.</p>
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-white transition-colors">Privacy</a>
+        <a href="#" class="hover:text-white transition-colors">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>

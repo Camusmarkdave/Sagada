@@ -1,0 +1,54 @@
+<section class="relative min-h-screen flex flex-col justify-center items-center pt-24 pb-12 px-6 overflow-hidden">
+  <!-- Parallax-style Background -->
+  <div class="absolute inset-0 z-0">
+    <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/90 z-10"></div>
+    <img src="/Images/Background Coffin.png" alt="Hanging Coffins Background" class="w-full h-full object-cover scale-105 animate-slow-zoom" />
+  </div>
+
+  <div class="relative z-10 w-full max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12 mt-10">
+    
+    <!-- Text Content -->
+    <div class="flex-1 text-center lg:text-left space-y-8">
+      <div class="inline-block border-b-4 border-brand-gold pb-2">
+        <h1 class="font-bebas text-7xl md:text-9xl text-white drop-shadow-2xl tracking-wide">
+          HANGING <span class="text-brand-gold">COFFINS</span>
+        </h1>
+      </div>
+
+      <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/10 shadow-2xl">
+        <p class="font-roboto text-lg md:text-xl text-gray-200 leading-relaxed">
+          {{ description }}
+        </p>
+        
+        <!-- Features List from TS -->
+        <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+          @for (feature of features; track feature) {
+            <div class="flex items-center gap-2 text-brand-gold font-bold uppercase tracking-wider text-sm">
+              <span class="text-xl">✦</span> {{ feature }}
+            </div>
+          }
+        </div>
+
+        <div class="mt-8 flex flex-wrap gap-4 justify-center lg:justify-start">
+          <a routerLink="/book-now" class="bg-brand-gold text-black px-8 py-3 rounded-full font-bold hover:bg-white transition-all duration-300 shadow-lg hover:shadow-brand-gold/50">BOOK TOUR</a>
+          <button (click)="share()" class="border-2 border-white text-white px-8 py-3 rounded-full font-bold hover:bg-white hover:text-black transition-all duration-300 flex items-center gap-2">
+            <span>SHARE</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" /></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="flex-1 grid grid-cols-2 gap-4 w-full">
+      <div class="space-y-4 mt-8">
+        <img src="/Images/Coffin1.png" class="w-full h-64 object-cover rounded-2xl shadow-2xl hover:scale-105 transition-transform duration-500 border border-white/10">
+        <img src="/Images/Coffin2.png" class="w-full h-48 object-cover rounded-2xl shadow-2xl hover:scale-105 transition-transform duration-500 border border-white/10">
+      </div>
+      <div class="space-y-4">
+        <img src="/Images/Coffin3.png" class="w-full h-48 object-cover rounded-2xl shadow-2xl hover:scale-105 transition-transform duration-500 border border-white/10">
+        <img src="/Images/Coffin4.png" class="w-full h-64 object-cover rounded-2xl shadow-2xl hover:scale-105 transition-transform duration-500 border border-white/10">
+      </div>
+    </div>
+  </div>
+</section>

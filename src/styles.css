@@ -1,0 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;600&display=swap');
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #1a1818;
+  color: white;
+  overflow-x: hidden;
+}
